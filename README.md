@@ -1,4 +1,4 @@
-# 📊 Extraction de Métadonnées des Bases de Données
+#  Extraction de Métadonnées des Bases de Données
 
 **Projet de Sécurité de Base de Données**
 
@@ -8,7 +8,7 @@ Extraction de métadonnées des bases de données à l'aide de : Python, SQL bru
 
 ---
 
-## 📁 Structure du projet
+##  Structure du projet
 
 ```
 ├── personne1-sql/          # Requêtes SQL brut (SSMS)
@@ -18,7 +18,7 @@ Extraction de métadonnées des bases de données à l'aide de : Python, SQL bru
 └── docs/                   # Documentation commune
 ```
 
-## 👥 Répartition des tâches
+##  Répartition des tâches
 
 | Personne | Responsabilité | Dossier |
 |----------|---------------|---------|
@@ -27,13 +27,13 @@ Extraction de métadonnées des bases de données à l'aide de : Python, SQL bru
 | **Personne 3** | Extraction avec Talend | `personne3-talend/` |
 | **Personne 4** | Cartographie, gouvernance et rapport final | `personne4-rapport/` |
 
-## 🔧 Base de données cible
+##  Base de données cible
 
 - **SGBD** : Microsoft SQL Server
 - **Base** : `MetadataLab`
 - **Connexion** : via Tailscale (réseau privé)
 
-## 🚀 Comment contribuer
+##  Comment contribuer
 
 1. Clone le repo :
    ```bash
