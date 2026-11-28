@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Talend
+personne3-talend/.Java/
+personne3-talend/.metadata/
+personne3-talend/temp/
+*.class
+*.jar
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Output data (too large for git)
+# Uncomment if you want to exclude Excel exports:
+# *.xlsx
+# *.csv
