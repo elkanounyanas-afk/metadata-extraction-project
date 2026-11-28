@@ -11,21 +11,21 @@ Extraction de métadonnées des bases de données à l'aide de : Python, SQL bru
 ##  Structure du projet
 
 ```
-├── personne1-sql/          # Requêtes SQL brut (SSMS)
-├── personne2-python/       # Scripts Python (pyodbc + pandas)
-├── personne3-talend/       # Jobs Talend Open Studio
-├── personne4-rapport/      # Cartographie, gouvernance, rapport final
+├── bilal-sql/              # Requêtes SQL brut (SSMS)
+├── anass-python/           # Scripts Python (pyodbc + pandas)
+├── yassine-talend/         # Jobs Talend Open Studio
+├── aymen-rapport/          # Cartographie, gouvernance, rapport final
 └── docs/                   # Documentation commune
 ```
 
 ##  Répartition des tâches
 
-| Personne | Responsabilité | Dossier |
-|----------|---------------|---------|
-| **Personne 1** | Étude de la BD et SQL brut | `personne1-sql/` |
-| **Personne 2** | Extraction avec Python | `personne2-python/` |
-| **Personne 3** | Extraction avec Talend | `personne3-talend/` |
-| **Personne 4** | Cartographie, gouvernance et rapport final | `personne4-rapport/` |
+| Membre | Responsabilité | Dossier |
+|--------|---------------|---------|
+| **Bilal** | Étude de la BD et SQL brut | `bilal-sql/` |
+| **Anass** | Extraction avec Python | `anass-python/` |
+| **Yassine** | Extraction avec Talend | `yassine-talend/` |
+| **Aymen** | Cartographie, gouvernance et rapport final | `aymen-rapport/` |
 
 ##  Base de données cible
 
@@ -49,6 +49,6 @@ Extraction de métadonnées des bases de données à l'aide de : Python, SQL bru
 
 ## ⚠️ Règles
 
-- **Ne modifie pas** les fichiers dans le dossier d'une autre personne
+- **Ne modifie pas** les fichiers dans le dossier d'un autre membre
 - **Ne commit jamais** de mots de passe ou identifiants (utilise `.env` ou `getpass`)
 - Mets des **messages de commit clairs** en français
